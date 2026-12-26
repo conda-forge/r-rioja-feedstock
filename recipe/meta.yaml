@@ -3,7 +3,7 @@
 
 package:
   name: r-rioja
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 134ce11661007f15ae22e36c4070ea35c565d35c3c75007f5f6760f4a008bcf6
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
